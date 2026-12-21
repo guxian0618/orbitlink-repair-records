@@ -1,0 +1,88 @@
+﻿[2026-12-22 06:30:38.518] [info]  [startup] isAdmin=false, inAdminGroup=true, launchedByElevation=false, userData=C:\Users\<user>\AppData\Roaming\OrbitLink, HOME=N/A
+[2026-12-22 06:30:38.624] [info]  [Sentry] 上次会话正常退出（pid=15024 版本=1.2.9 退出诱因：无（整个会话没记录到任何用户操作或系统信号））
+[2026-12-22 06:30:38.624] [info]  [Sentry] 运行环境：系统版本=10.0.26300 平台=win32 架构=x64 Rosetta转译=否 内存=31.6GB App版本=1.2.9 Electron=32.3.3 Chrome=128.0.6613.186 Node=20.18.1 管理员权限=false 打包=true
+[2026-12-22 06:30:38.678] [info]  [ServiceManager] 连服务模式：等待并校验端口文件 E:\gitthut\OrbitLink\resources\OrbitLink\.grpc-port
+[2026-12-22 06:30:38.734] [info]  [ServiceManager] 端口 49678 暂不可连，等待服务就绪/写入新端口...
+[2026-12-22 06:30:39.099] [info]  [hardware] 取序列号完成，耗时 421ms（本次运行期内后续调用直接走缓存）
+[2026-12-22 06:30:39.802] [info]  [apiBase] 登录探测 https://r***.top/api/v1/ -> 通
+[2026-12-22 06:30:39.803] [info]  [apiBase] 登录探测 https://m***.top/api/v1/ -> 通
+[2026-12-22 06:30:39.803] [info]  [apiBase] 登录探测 https://o***.top/api/v1/ -> 通
+[2026-12-22 06:30:39.803] [info]  [apiBase] 登录探测 https://d***.top/api/v1/ -> 通
+[2026-12-22 06:30:39.803] [info]  [apiBase] 登录探测 https://p***.top/api/v1/ -> 不通
+[2026-12-22 06:30:39.804] [info]  [apiBase] 登录探测 https://i***.top/api/v1/ -> 不通
+[2026-12-22 06:30:39.804] [info]  [apiBase] 登录探测 https://a***.com/api/v1/ -> 通
+[2026-12-22 06:30:39.804] [info]  [apiBase] 选用域名：https://r***.top/api/v1/（本轮探活通过 4 个，订阅刷新将并发竞速）
+[2026-12-22 06:31:08.944] [warn]  [PreWarm] 后端预热失败（渲染进程会重试）: 后端服务未就绪：OrbitLinkService 可能未运行（被杀软拦截/服务被禁/启动失败），请查看日志或重装
+[2026-12-22 06:31:08.945] [error] [service:start] 启动失败：后端服务未就绪：OrbitLinkService 可能未运行（被杀软拦截/服务被禁/启动失败），请查看日志或重装
+[2026-12-22 06:32:52.079] [error] [initBackend] 服务启动失败: [object Object]
+[2026-12-22 06:33:50.841] [info]  [appSettings] 设置代理模式: 1
+[2026-12-22 06:33:50.842] [info]  [appSettings] 设置代理模式: 0
+[2026-12-22 06:33:52.546] [info]  [appSettings] 设置代理模式: 0
+[2026-12-22 06:33:52.547] [info]  [appSettings] 设置代理模式: 0
+[2026-12-22 06:34:03.851] [error] Uncaught (in promise) Error: Cannot read properties of null (reading 'profile')
+[2026-12-22 06:34:19.124] [warn]  宸茶缃畒uyanId锛屽叾浠� id 灏嗕笉鐢熸晥
+[2026-12-22 06:34:19.200] [warn]  宸茶缃畒uyanId锛屽叾浠� id 灏嗕笉鐢熸晥
+[2026-12-22 06:34:45.818] [error] Uncaught (in promise) Error: Cannot read properties of null (reading 'profile')
+[2026-12-22 06:35:11.437] [info]  [Sentry] 退出诱因记录：用户点击了窗口关闭按钮
+[2026-12-22 06:35:11.438] [info]  [FATAL] app before-quit（进入正常退出流程）
+[2026-12-22 06:35:11.438] [warn]  [quit] 退出前关闭加速未完成（不阻塞退出）：Cannot read properties of null (reading 'core')
+[2026-12-22 06:35:11.438] [info]  [FATAL] app before-quit（进入正常退出流程）
+[2026-12-22 06:35:11.447] [info]  [Sentry] 本次会话正常退出，运行时长 0小时4分32秒，退出诱因：用户点击了窗口关闭按钮（发生在 0小时0分0秒 前）
+[2026-12-22 06:35:11.447] [info]  [FATAL] main process exit code=0
+[2026-12-22 06:35:11.447] [info]  [FATAL] app quit，exitCode=0
+[2026-12-22 06:35:22.198] [info]  [startup] isAdmin=false, inAdminGroup=true, launchedByElevation=false, userData=C:\Users\<user>\AppData\Roaming\OrbitLink, HOME=N/A
+[2026-12-22 06:35:22.253] [info]  [Sentry] 上次会话正常退出（pid=21332 版本=1.2.9 退出诱因：用户点击了窗口关闭按钮（2026/12/22 06:35:11））
+[2026-12-22 06:35:22.253] [info]  [Sentry] 运行环境：系统版本=10.0.26300 平台=win32 架构=x64 Rosetta转译=否 内存=31.6GB App版本=1.2.9 Electron=32.3.3 Chrome=128.0.6613.186 Node=20.18.1 管理员权限=false 打包=true
+[2026-12-22 06:35:22.319] [info]  [ServiceManager] 连服务模式：等待并校验端口文件 E:\gitthut\OrbitLink\resources\OrbitLink\.grpc-port
+[2026-12-22 06:35:22.343] [info]  [ServiceManager] 端口 49678 暂不可连，等待服务就绪/写入新端口...
+[2026-12-22 06:35:22.892] [info]  [hardware] 取序列号完成，耗时 574ms（本次运行期内后续调用直接走缓存）
+[2026-12-22 06:35:23.424] [info]  [apiBase] 登录探测 https://r***.top/api/v1/ -> 通
+[2026-12-22 06:35:23.424] [info]  [apiBase] 登录探测 https://m***.top/api/v1/ -> 通
+[2026-12-22 06:35:23.424] [info]  [apiBase] 登录探测 https://o***.top/api/v1/ -> 通
+[2026-12-22 06:35:23.425] [info]  [apiBase] 登录探测 https://d***.top/api/v1/ -> 通
+[2026-12-22 06:35:23.425] [info]  [apiBase] 登录探测 https://p***.top/api/v1/ -> 不通
+[2026-12-22 06:35:23.425] [info]  [apiBase] 登录探测 https://i***.top/api/v1/ -> 不通
+[2026-12-22 06:35:23.425] [info]  [apiBase] 登录探测 https://a***.com/api/v1/ -> 通
+[2026-12-22 06:35:23.425] [info]  [apiBase] 选用域名：https://r***.top/api/v1/（本轮探活通过 4 个，订阅刷新将并发竞速）
+[2026-12-22 06:35:36.763] [error] Uncaught (in promise) Error: Cannot read properties of null (reading 'profile')
+[2026-12-22 06:35:51.619] [error] Uncaught (in promise) Error: Cannot read properties of null (reading 'profile')
+[2026-12-22 06:35:52.424] [warn]  [PreWarm] 后端预热失败（渲染进程会重试）: 后端服务未就绪：OrbitLinkService 可能未运行（被杀软拦截/服务被禁/启动失败），请查看日志或重装
+[2026-12-22 06:35:52.424] [error] [service:start] 启动失败：后端服务未就绪：OrbitLinkService 可能未运行（被杀软拦截/服务被禁/启动失败），请查看日志或重装
+[2026-12-22 06:39:02.204] [error] [api:request] 请求失败 get https://r***.top/api/v1//user/knowledge/fetch code=ECONNABORTED status=N/A msg=write ECONNABORTED
+[2026-12-22 06:39:02.205] [warn]  [apiBase] 域名 https://r***.top/api/v1/ 网络级失败（ECONNABORTED），切换到 https://m***.top/api/v1/
+[2026-12-22 06:39:02.213] [error] [initBackend] 服务启动失败: [object Object]
+[2026-12-22 06:39:02.255] [error] Uncaught (in promise) Error: Cannot read properties of null (reading 'profile')
+[2026-12-22 06:40:35.003] [info]  [startup] isAdmin=false, inAdminGroup=true, launchedByElevation=false, userData=C:\Users\<user>\AppData\Roaming\OrbitLink, HOME=N/A
+[2026-12-22 06:40:35.055] [error] [Sentry] 上次会话非正常结束（进程被强杀或原生崩溃，未走正常退出流程）：pid=3588 版本=1.2.9 启动=2026/12/22 06:35:22 最后心跳=2026/12/22 06:39:02 存活=0小时3分39秒 最后内存 rss=141MB 全进程=420MB 退出诱因：无（整个会话没记录到任何用户操作或系统信号）
+[2026-12-22 06:40:35.056] [info]  [Sentry] 运行环境：系统版本=10.0.26300 平台=win32 架构=x64 Rosetta转译=否 内存=31.6GB App版本=1.2.9 Electron=32.3.3 Chrome=128.0.6613.186 Node=20.18.1 管理员权限=false 打包=true
+[2026-12-22 06:40:35.107] [info]  [ServiceManager] 连服务模式：等待并校验端口文件 E:\gitthut\OrbitLink\resources\OrbitLink\.grpc-port
+[2026-12-22 06:40:35.127] [info]  [ServiceManager] gRPC port (from service file, probed alive): 56487
+[2026-12-22 06:40:35.426] [info]  [hardware] 取序列号完成，耗时 320ms（本次运行期内后续调用直接走缓存）
+[2026-12-22 06:40:35.604] [info]  [gRPC] Clients connected to 127.0.0.1:56487
+[2026-12-22 06:40:36.399] [info]  [apiBase] 登录探测 https://r***.top/api/v1/ -> 通
+[2026-12-22 06:40:36.400] [info]  [apiBase] 登录探测 https://m***.top/api/v1/ -> 通
+[2026-12-22 06:40:36.400] [info]  [apiBase] 登录探测 https://o***.top/api/v1/ -> 通
+[2026-12-22 06:40:36.401] [info]  [apiBase] 登录探测 https://d***.top/api/v1/ -> 通
+[2026-12-22 06:40:36.401] [info]  [apiBase] 登录探测 https://p***.top/api/v1/ -> 不通
+[2026-12-22 06:40:36.401] [info]  [apiBase] 登录探测 https://i***.top/api/v1/ -> 不通
+[2026-12-22 06:40:36.401] [info]  [apiBase] 登录探测 https://a***.com/api/v1/ -> 通
+[2026-12-22 06:40:36.401] [info]  [apiBase] 选用域名：https://r***.top/api/v1/（本轮探活通过 4 个，订阅刷新将并发竞速）
+[2026-12-22 06:40:36.559] [info]  [apiBase] 已下发控制面直连域名 8 个
+[2026-12-22 06:40:36.596] [info]  ✅服务已就绪
+[2026-12-22 06:40:37.330] [info]  [appSettings] 设置默认节点: 5112558376284145460
+[2026-12-22 06:40:43.712] [info]  [loadProfileFromStorage] 开始加载，indexId: 5112558376284145460
+[2026-12-22 06:40:43.712] [info]  [loadProfileFromStorage] sessionStorage 原始数据: {"index_id":"5112558376284145460","rawName":"V6-111|波兰|暑期A","remarks":"V6-111|波兰|暑期A","line":"专线","flag":"🇨","rateText":"—","delayMs":178,"address":"a***.top","is_default":false}
+[2026-12-22 06:40:43.713] [info]  [loadProfileFromStorage] 解析后的 profile: [object Object]
+[2026-12-22 06:40:43.713] [info]  [loadProfileFromStorage] p***.value 已设置: [object Proxy]
+[2026-12-22 06:40:50.962] [info]  [appSettings] 设置默认节点: 4621014445392566340
+[2026-12-22 06:40:52.046] [info]  [startService] 开始调用，serviceReady: false starting: false
+[2026-12-22 06:40:52.047] [info]  [startService] 准备调用 c***.reload
+[2026-12-22 06:40:52.763] [info]  [startService] c***.reload 返回: [object Object]
+[2026-12-22 06:40:52.763] [info]  [startService] 启动成功
+[2026-12-22 06:40:52.781] [info]  [appSettings] startAccelerating 开始，profileId: 4621014445392566340
+[2026-12-22 06:40:52.781] [info]  [appSettings] 恢复之前保存的时间: 0 秒
+[2026-12-22 06:40:52.781] [info]  [appSettings] startTimer 已启动，interval: 1000ms
+[2026-12-22 06:40:52.782] [info]  [appSettings] 计时器已启动
+[2026-12-22 06:41:04.589] [info]  [appSettings] 设置代理模式: 0
+[2026-12-22 06:45:35.145] [info]  [Sentry] 心跳：已运行 0小时5分0秒 内存 rss=140MB 全进程=406MB
+

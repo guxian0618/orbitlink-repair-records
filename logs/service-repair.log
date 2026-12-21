@@ -1,0 +1,14 @@
+﻿
+[06:38:35] === OrbitLink service repair start ===
+[06:38:35] User=<redacted> IsAdmin=True
+[06:38:35] exe exists: True
+[06:38:35] before sc query: [SC] EnumQueryServicesStatus:OpenService 失败 1060: |  | 指定的服务未安装。
+[06:38:35] running V2rayNService.exe --install-service
+[06:38:39] install exit code=0
+[06:38:45] after sc query: SERVICE_NAME: OrbitLinkService  |         TYPE               : 10  WIN32_OWN_PROCESS   |         STATE              : 4  RUNNING  |                                 (STOPPABLE, NOT_PAUSABLE, ACCEPTS_SHUTDOWN) |         WIN32_EXIT_CODE    : 0  (0x0) |         SERVICE_EXIT_CODE  : 0  (0x0) |         CHECKPOINT         : 0x0 |         WAIT_HINT          : 0x0
+[06:38:45] sc start: [SC] StartService 失败 1056: |  | 服务的实例已在运行中。
+[06:38:49] service status=Running StartType=Automatic
+[06:38:49] port file=56487
+[06:38:56] port 56487 reachable=True
+[06:38:56] === OrbitLink service repair end ===
+
